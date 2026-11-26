@@ -1,0 +1,1 @@
+import{E as e,M as t,Y as n,j as r}from"../chunks/CpdZvIzV.js";import{t as i}from"../chunks/BTDIs0dM.js";function a(a,o){i(a,{title:`Browser to browser`,children:(i,a)=>{var s=t(),c=n(s);e(c,()=>o.children),r(i,s)},$$slots:{default:!0}})}export{a as component};

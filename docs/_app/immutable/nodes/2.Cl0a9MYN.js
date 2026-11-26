@@ -1,0 +1,1 @@
+import{E as e,J as t,N as n,j as r,lt as i}from"../chunks/CpdZvIzV.js";var a=n(`<main class="svelte-1br2sqw"><!></main>`);function o(n,o){var s=a(),c=t(s);e(c,()=>o.children),i(s),r(n,s)}export{o as component};

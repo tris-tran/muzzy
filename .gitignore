@@ -9,3 +9,6 @@ dist/
 
 # Private letters and the scripts that build them; only the stamps (public/static/stamps/) live here.
 /slowly/
+
+# The movie server: a local tool, never pushed.
+/movie-server/

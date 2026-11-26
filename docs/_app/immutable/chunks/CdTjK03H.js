@@ -1,0 +1,1 @@
+import{G as e,N as t,f as n,j as r,t as i}from"./CpdZvIzV.js";var a=t(`<div aria-hidden="true"><span class="svelte-1dk7kro"></span></div>`);function o(t,o){let s=i(o,`flowing`,3,!1),c=i(o,`vertical`,3,!1);var l=a();let u;e(()=>u=n(l,1,`pipe svelte-1dk7kro`,null,u,{flowing:s(),vertical:c()})),r(t,l)}export{o as t};

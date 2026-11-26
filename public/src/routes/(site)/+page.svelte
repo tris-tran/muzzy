@@ -10,6 +10,7 @@
 	import Factory from '../benchmarks/components/Factory.svelte';
 	import { requests } from '../benchmarks/components/requests.js';
 	import Machine from '../compression/components/Machine.svelte';
+	import P2pVisual from '../p2p/components/CardVisual.svelte';
 
 	const explainers = [
 		{
@@ -47,6 +48,13 @@
 			number: '05',
 			title: 'How do you make a file smaller?',
 			text: 'Squeezing text with gz and photos with JPEG. What gets kept, and what gets thrown away.'
+		},
+		{
+			id: 'p2p',
+			href: '/p2p',
+			number: '06',
+			title: 'How do two browsers talk without a server?',
+			text: 'A meeting point borrowed from BitTorrent, a swap of envelopes, and a direct line. With a live demo to try with someone.'
 		}
 	];
 
@@ -87,6 +95,8 @@
 						<Machine kind="compress" working />
 						<span class="doc packed"><i></i><i></i><i></i></span>
 					</div>
+				{:else if e.id === 'p2p'}
+					<P2pVisual />
 				{:else}
 					<div class="belt"><Factory rows={requests} {stations} end="crate" compact /></div>
 				{/if}
