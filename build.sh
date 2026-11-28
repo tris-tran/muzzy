@@ -18,6 +18,7 @@ done
 
 echo "==> Building private"
 npm --prefix private run books   # the letter books: encrypted PDFs + their keys (src/books.js)
+npm --prefix private run songs   # the songs list (src/songs.js), from what slowly/download-links.mjs saved
 npm --prefix private run build
 npm --prefix private run encrypt
 
